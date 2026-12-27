@@ -78,3 +78,82 @@ of 83.33%.
 These models do not understand information in the
 same way humans do. They identify learned patterns
 and generate predictions based on their training.
+
+# Part 2 – Step 4: Understanding How Models Learn
+
+## 1. Teaching Models to See (Images)
+
+The neural network learned to distinguish dogs from
+cats by comparing its predictions with the actual
+labels and adjusting its weights through backpropagation.
+
+It may have learned patterns related to colors,
+textures, shapes and combinations of pixel values.
+The model's learned features were not directly visualized.
+
+Flattening converted each 32 x 32 RGB image into
+a vector of 3,072 numerical values.
+
+This allowed a dense neural network to process
+the images. However, the model no longer had an
+explicit two-dimensional spatial structure.
+It became harder to learn relationships between
+neighboring pixels and local visual features.
+
+## 2. Teaching Models to Understand (Audio)
+
+Unlike images, audio consists of waveform samples
+that change over time.
+
+The pretrained transformer learned acoustic
+representations, speech patterns and temporal
+relationships. These representations support
+the classification of spoken customer intents.
+
+Using a pretrained model reduced the computational
+resources, training time and data requirements.
+
+This was particularly important because my
+Intel-based MacBook had hardware and software
+compatibility limitations.
+
+## 3. Transfer Learning
+
+Transfer learning allows knowledge acquired during
+one training task to support a related task.
+
+A pretrained speech model can reuse learned acoustic
+representations and adapt them to intent classification
+through fine-tuning.
+
+This is similar to humans applying previously
+acquired knowledge to new situations.
+
+However, the selected Wav2Vec2 model was already
+fine-tuned for MInDS-14. Therefore, my evaluation
+does not demonstrate generalization to an entirely
+independent dataset.
+
+## 4. Model Architecture
+
+The image classifier used dense layers because
+it was designed as a simple neural network for
+fixed-size numerical input.
+
+The audio classifier used a Wav2Vec2 architecture
+with convolutional feature extraction and transformer
+layers to process sequential audio information.
+
+Transformers use attention mechanisms to capture
+relationships between different positions within
+a sequence.
+
+Convolutional layers use shared filters to detect
+local patterns, such as edges and textures in images.
+
+Transformer layers use attention to capture
+contextual relationships, including dependencies
+between more distant positions.
+
+Different architectures are suitable for different
+data structures and classification tasks.
